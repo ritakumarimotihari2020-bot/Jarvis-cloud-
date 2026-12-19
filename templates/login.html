@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f"><title>JARVIS Cloud · Login</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="shell auth-shell"><div class="brand"><div class="orb">J</div><div><p class="eyebrow">PRIVATE WORKSPACE</p><h1>JARVIS <span>Cloud</span></h1></div></div>
+<section class="panel auth-panel"><p class="eyebrow">SECURE ACCESS</p><h2>Welcome back</h2><p class="muted">Sign in to your personal phone-hosted cloud.</p>
+{% with messages = get_flashed_messages(with_categories=true) %}{% for category, message in messages %}<div class="notice {{ category }}">{{ message }}</div>{% endfor %}{% endwith %}
+<form method="post" class="stack"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">Unlock workspace →</button></form></section><p class="footnote">Private by default · Stored on this Android device</p></main></body></html>
